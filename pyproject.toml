@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "syyoon2001", email = "syyoon2001@gmail.com" }
 ]
-requires-python = ">=3.13,<4.0"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "aiofiles>=25.1.0",
     "bs4>=0.0.2",
